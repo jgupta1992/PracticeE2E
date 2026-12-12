@@ -1,0 +1,2 @@
+A new file added into the repository.
+A new line added into the file.
