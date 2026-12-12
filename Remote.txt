@@ -1,4 +1,4 @@
 A new file has been added by me in the github repository.
 A new line that has been added from the feature branch.
 A new line added via master branch.
-
+A new line added into the file to check the rebase.
