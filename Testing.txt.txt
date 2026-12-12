@@ -3,3 +3,4 @@ A new line added into the file.
 A new line has been added from the feature branch.
 A new line that has been added into the file via master branch.
 A new line that has been added into the file for rebase checking.
+A new line that has been added into the cheerypick branch.

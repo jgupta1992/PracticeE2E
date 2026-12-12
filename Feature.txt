@@ -1,3 +1,4 @@
 A new file that has been added via feature branch.
 A new line has been added via master branch.
 A new line has been added into the file to understand the git rebae concept.
+A new line has been added into the file via cheerypick.
